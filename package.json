@@ -12,7 +12,7 @@
     "express",
     "tea"
   ],
-  "author": "hitesh choudhary",
+  "author": "Md Sameer",
   "license": "ISC",
   "dependencies": {
     "express": "^4.21.2"
